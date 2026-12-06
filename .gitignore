@@ -10,3 +10,6 @@ vector_store/
 # Virtual environments
 .venv
 .env
+
+# Source documents (keep private PDFs out of Git)
+data/pdf/*.pdf
